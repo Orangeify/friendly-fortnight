@@ -9,7 +9,7 @@
 	},
 	"scripts": {
 		"start": "node src/index.js",
-		"build": "echo \"No build step required; static assets are in ./public\"",
+		"build": "node ./scripts/copy-static.mjs",
 		"vercel-build": "npm run build",
 		"format": "prettier --config .prettierrc.js --write .",
 		"lint": "eslint ./src/",
